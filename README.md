@@ -26,13 +26,13 @@ Total: **53,970** lines of code across **339** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.4 / 10**
+Overall score: **4.9 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Pinned-Dependencies** (-1/10) — internal error: internal error: invalid Dockerfile: Syntax error - can't find = in "#". Must be of the form: name=value
+- **Code-Review** (1/10) — Found 3/29 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,488 · **Forks**: 379 · **Open issues**: 1,729 · **Contributors**: 128
+- **Stars**: 9,493 · **Forks**: 379 · **Open issues**: 1,729 · **Contributors**: 128
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 1 | 4 | 1 |
-| last60d | 2026-10-01 | 1 | 27 | 4 | 6 | 4 | 127 |
-| 90d | 2026-09-01 | 1 | 32 | 4 | 13 | 4 | 148 |
-| last180d | 2026-06-03 | 2 | 63 | 4 | 59 | 4 | 226 |
-| 360d | 2025-12-05 | 2 | 173 | 4 | 127 | 4 | 624 |
-| last720d | 2024-12-10 | 4 | 273 | 4 | 227 | 4 | 1028 |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 1 | 4 | 1 |
+| last60d | 2026-10-02 | 1 | 27 | 4 | 6 | 4 | 127 |
+| 90d | 2026-09-02 | 1 | 32 | 4 | 13 | 4 | 148 |
+| last180d | 2026-06-04 | 2 | 63 | 4 | 58 | 4 | 226 |
+| 360d | 2025-12-06 | 2 | 173 | 4 | 127 | 4 | 624 |
+| last720d | 2024-12-11 | 4 | 273 | 4 | 227 | 4 | 1028 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for visidata lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:19:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:29:26Z._

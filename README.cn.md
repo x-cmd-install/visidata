@@ -26,13 +26,13 @@ x install visidata
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.4 / 10**
+总评分: **4.9 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Pinned-Dependencies** (-1/10) — internal error: internal error: invalid Dockerfile: Syntax error - can't find = in "#". Must be of the form: name=value
+- **Code-Review** (1/10) — Found 3/29 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install visidata
 
 ## 流行度
 
-- **Star**: 9,488 · **Fork**: 379 · **开放 issue**: 1,729 · **贡献者**: 128
+- **Star**: 9,493 · **Fork**: 379 · **开放 issue**: 1,729 · **贡献者**: 128
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install visidata
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 1 | 4 | 1 |
-| last60d | 2026-10-01 | 1 | 27 | 4 | 6 | 4 | 127 |
-| 90d | 2026-09-01 | 1 | 32 | 4 | 13 | 4 | 148 |
-| last180d | 2026-06-03 | 2 | 63 | 4 | 59 | 4 | 226 |
-| 360d | 2025-12-05 | 2 | 173 | 4 | 127 | 4 | 624 |
-| last720d | 2024-12-10 | 4 | 273 | 4 | 227 | 4 | 1028 |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 1 | 4 | 1 |
+| last60d | 2026-10-02 | 1 | 27 | 4 | 6 | 4 | 127 |
+| 90d | 2026-09-02 | 1 | 32 | 4 | 13 | 4 | 148 |
+| last180d | 2026-06-04 | 2 | 63 | 4 | 58 | 4 | 226 |
+| 360d | 2025-12-06 | 2 | 173 | 4 | 127 | 4 | 624 |
+| last720d | 2024-12-11 | 4 | 273 | 4 | 227 | 4 | 1028 |
 
 ## Release 资产
 
@@ -80,4 +80,4 @@ visidata 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:19:41Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:29:28Z._
