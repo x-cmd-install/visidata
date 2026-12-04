@@ -14,11 +14,11 @@ x install visidata
 
 ## Code insight
 
-Total: **53,970** lines of code across **339** files in the top 5 languages.
+Total: **53,994** lines of code across **339** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 35,497 | 1,307 | 8,303 | 316 |
+| Python | 35,517 | 1,307 | 8,308 | 316 |
 | Svg | 11,417 | 3 | 120 | 3 |
 | Yaml | 1,364 | 0 | 2 | 2 |
 | ReStructuredText | 1,305 | 0 | 653 | 17 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.5` (2026-10-28)
-- **Last commit**: 2026-11-11
+- **Last commit**: 2026-12-03
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 9,497 · **Forks**: 378 · **Open issues**: 1,729 · **Contributors**: 128
+- **Stars**: 9,501 · **Forks**: 378 · **Open issues**: 1,729 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 883 · **Open PRs**: 4 · **Closed issues**: 1724 · **Open issues**: 5 · **Commits**: 8903
+- **Releases**: 49 · **Merged PRs**: 885 · **Open PRs**: 3 · **Closed issues**: 1727 · **Open issues**: 2 · **Commits**: 8906
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 1 | 1 | 4 | 1 |
-| last60d | 2026-10-03 | 1 | 27 | 4 | 3 | 4 | 127 |
-| 90d | 2026-09-03 | 1 | 32 | 4 | 13 | 4 | 148 |
-| last180d | 2026-06-05 | 2 | 63 | 4 | 57 | 4 | 226 |
-| 360d | 2025-12-07 | 2 | 173 | 4 | 127 | 4 | 624 |
-| last720d | 2024-12-12 | 4 | 273 | 4 | 227 | 4 | 1028 |
+| 30d | 2026-11-04 | 0 | 2 | 0 | 4 | 1 | 4 |
+| last60d | 2026-10-05 | 1 | 29 | 3 | 6 | 1 | 130 |
+| 90d | 2026-09-05 | 1 | 33 | 3 | 15 | 1 | 151 |
+| last180d | 2026-06-07 | 2 | 64 | 3 | 56 | 1 | 229 |
+| 360d | 2025-12-09 | 2 | 174 | 3 | 130 | 1 | 627 |
+| last720d | 2024-12-14 | 4 | 275 | 3 | 229 | 1 | 1031 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for visidata lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:52:14Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:47:52Z._
