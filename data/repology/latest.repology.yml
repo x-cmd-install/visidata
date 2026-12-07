@@ -182,16 +182,16 @@
     - anja.kefala@gmail.com
   categories:
     - misc
-- repo: fedora_39
+- repo: fedora_40
   subrepo: release
   srcname: visidata
   binnames:
     - visidata
     - python3-visidata
   visiblename: visidata
-  version: 2.11.1
-  origversion: 2.11.1-2.fc39
-  status: outdated
+  version: 3.0.2
+  origversion: 3.0.2-2.fc40
+  status: legacy
   summary: Terminal interface for exploring and arranging tabular data
   licenses:
     - GPL-3.0-only
@@ -207,21 +207,6 @@
   version: 3.1.1
   origversion: 3.1.1-1.fc40
   status: outdated
-  summary: Terminal interface for exploring and arranging tabular data
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: release
-  srcname: visidata
-  binnames:
-    - visidata
-    - python3-visidata
-  visiblename: visidata
-  version: 3.0.2
-  origversion: 3.0.2-2.fc40
-  status: legacy
   summary: Terminal interface for exploring and arranging tabular data
   licenses:
     - GPL-3.0-only
@@ -482,6 +467,18 @@
     - markus1189@gmail.com
   licenses:
     - GPL-3.0
+- repo: nix_stable_26_11
+  srcname: visidata
+  visiblename: visidata
+  version: "3.5"
+  origversion: null
+  status: newest
+  summary: Interactive terminal multitool for tabular data
+  maintainers:
+    - 7c6f434c@mail.ru
+    - markus1189@gmail.com
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: visidata
   visiblename: visidata
@@ -506,17 +503,6 @@
     - stu.ports@spacehopper.org
   categories:
     - math
-- repo: parabola
-  subrepo: extra
-  srcname: visidata
-  binname: visidata
-  visiblename: visidata
-  version: "3.5"
-  origversion: 3.5-1
-  status: newest
-  summary: Terminal spreadsheet multitool for discovering and arranging data
-  licenses:
-    - GPL-3.0-only
 - repo: pardus_21
   subrepo: main
   srcname: visidata
@@ -531,7 +517,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: visidata
   binnames:
     - visidata
@@ -545,7 +531,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: visidata
   binnames:
     - visidata
