@@ -58,18 +58,36 @@ x install visidata
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 0 | 1 | 1 | 3 |
-| last60d | 2026-10-13 | 1 | 28 | 3 | 6 | 1 | 129 |
-| 90d | 2026-09-13 | 1 | 30 | 3 | 10 | 1 | 144 |
-| last180d | 2026-06-15 | 2 | 58 | 3 | 53 | 1 | 217 |
-| 360d | 2025-12-17 | 2 | 173 | 3 | 129 | 1 | 606 |
-| last720d | 2024-12-22 | 4 | 270 | 3 | 223 | 1 | 1030 |
+| 30d | 2026-11-13 | 0 | 2 | 0 | 0 | 1 | 3 |
+| last60d | 2026-10-14 | 1 | 28 | 3 | 6 | 1 | 48 |
+| 90d | 2026-09-14 | 1 | 30 | 3 | 10 | 1 | 143 |
+| last180d | 2026-06-16 | 2 | 58 | 3 | 52 | 1 | 205 |
+| 360d | 2025-12-18 | 2 | 173 | 3 | 128 | 1 | 594 |
+| last720d | 2024-12-23 | 4 | 270 | 3 | 223 | 1 | 1030 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [man.md](https://github.com/saulpw/visidata/releases/download/v3.5/man.md) | 145.3 KiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/visidata) 上共有 **61** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**47** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.4` | ⚠️ outdated |
+| Debian 14 | `3.4` | ⚠️ outdated |
+| Debian 13 | `3.0.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.0.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
+| Arch | `3.5` | ✅ latest |
+| Homebrew | `3.5` | ✅ latest |
+| Fedora rawhide | `3.3` | ⚠️ outdated |
+| Nix unstable | `3.5` | ✅ latest |
+| Void | `3.3` | ⚠️ outdated |
+| Alpine edge | `3.3` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -80,4 +98,4 @@ visidata 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:02:58Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T15:15:37Z._
