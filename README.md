@@ -48,46 +48,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,530 · **Forks**: 380 · **Open issues**: 1,729 · **Contributors**: 128
+- **Stars**: 9,533 · **Forks**: 382 · **Open issues**: 1,729 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 885 · **Open PRs**: 3 · **Closed issues**: 1727 · **Open issues**: 2 · **Commits**: 8906
+- **Releases**: 49 · **Merged PRs**: 885 · **Open PRs**: 4 · **Closed issues**: 1727 · **Open issues**: 2 · **Commits**: 8906
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 2 | 0 | 0 | 1 | 3 |
-| last60d | 2026-10-14 | 1 | 28 | 3 | 6 | 1 | 48 |
-| 90d | 2026-09-14 | 1 | 30 | 3 | 10 | 1 | 143 |
-| last180d | 2026-06-16 | 2 | 58 | 3 | 52 | 1 | 205 |
-| 360d | 2025-12-18 | 2 | 173 | 3 | 128 | 1 | 594 |
-| last720d | 2024-12-23 | 4 | 270 | 3 | 223 | 1 | 1030 |
+| 30d | 2026-11-14 | 0 | 2 | 1 | 0 | 1 | 3 |
+| last60d | 2026-10-15 | 1 | 28 | 4 | 6 | 1 | 48 |
+| 90d | 2026-09-15 | 1 | 30 | 4 | 10 | 1 | 143 |
+| last180d | 2026-06-17 | 2 | 58 | 4 | 51 | 1 | 205 |
+| 360d | 2025-12-19 | 2 | 172 | 4 | 128 | 1 | 594 |
+| last720d | 2024-12-24 | 4 | 268 | 4 | 223 | 1 | 1030 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [man.md](https://github.com/saulpw/visidata/releases/download/v3.5/man.md) | 145.3 KiB | `other` |
-
-## Distribution status
-
-Reported by **61** distros on [repology.org](https://repology.org/project/visidata). **10** are ✅ on the latest upstream release, **47** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.4` | ⚠️ outdated |
-| Debian 14 | `3.4` | ⚠️ outdated |
-| Debian 13 | `3.0.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.0.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
-| Arch | `3.5` | ✅ latest |
-| Homebrew | `3.5` | ✅ latest |
-| Fedora rawhide | `3.3` | ⚠️ outdated |
-| Nix unstable | `3.5` | ✅ latest |
-| Void | `3.3` | ⚠️ outdated |
-| Alpine edge | `3.3` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -98,4 +80,4 @@ Install metadata for visidata lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:15:35Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:52:06Z._
