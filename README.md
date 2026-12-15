@@ -14,14 +14,14 @@ x install visidata
 
 ## Code insight
 
-Total: **53,994** lines of code across **339** files in the top 5 languages.
+Total: **54,099** lines of code across **339** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 35,517 | 1,307 | 8,308 | 316 |
+| Python | 35,618 | 1,307 | 8,325 | 316 |
 | Svg | 11,417 | 3 | 120 | 3 |
 | Yaml | 1,364 | 0 | 2 | 2 |
-| ReStructuredText | 1,305 | 0 | 653 | 17 |
+| ReStructuredText | 1,309 | 0 | 656 | 17 |
 | Bitbake | 1,137 | 0 | 3 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,34 +42,34 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.5` (2026-10-28)
-- **Last commit**: 2026-12-03
+- **Latest**: `v3.5.1` (2026-12-14)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 9,533 · **Forks**: 382 · **Open issues**: 1,729 · **Contributors**: 128
+- **Stars**: 9,533 · **Forks**: 382 · **Open issues**: 1,730 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 885 · **Open PRs**: 4 · **Closed issues**: 1727 · **Open issues**: 2 · **Commits**: 8906
+- **Releases**: 50 · **Merged PRs**: 885 · **Open PRs**: 3 · **Closed issues**: 1727 · **Open issues**: 3 · **Commits**: 8918
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 2 | 1 | 0 | 1 | 3 |
-| last60d | 2026-10-15 | 1 | 28 | 4 | 6 | 1 | 48 |
-| 90d | 2026-09-15 | 1 | 30 | 4 | 10 | 1 | 143 |
-| last180d | 2026-06-17 | 2 | 58 | 4 | 51 | 1 | 205 |
-| 360d | 2025-12-19 | 2 | 172 | 4 | 128 | 1 | 594 |
-| last720d | 2024-12-24 | 4 | 268 | 4 | 223 | 1 | 1030 |
+| 30d | 2026-11-15 | 1 | 2 | 0 | 0 | 2 | 15 |
+| last60d | 2026-10-16 | 2 | 28 | 3 | 5 | 2 | 60 |
+| 90d | 2026-09-16 | 2 | 30 | 3 | 10 | 2 | 155 |
+| last180d | 2026-06-18 | 3 | 57 | 3 | 51 | 2 | 217 |
+| 360d | 2025-12-20 | 3 | 172 | 3 | 128 | 2 | 606 |
+| last720d | 2024-12-25 | 5 | 268 | 3 | 223 | 2 | 1042 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [man.md](https://github.com/saulpw/visidata/releases/download/v3.5/man.md) | 145.3 KiB | `other` |
+| [man.md](https://github.com/saulpw/visidata/releases/download/v3.5.1/man.md) | 145.4 KiB | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for visidata lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:52:06Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:44:59Z._
