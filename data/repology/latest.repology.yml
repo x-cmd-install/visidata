@@ -1,3 +1,50 @@
+- repo: kali_rolling
+  subrepo: main
+  srcname: visidata
+  binnames:
+    - visidata
+  visiblename: visidata
+  version: "3.4"
+  origversion: 3.4-1
+  status: outdated
+  maintainers:
+    - debian-science-maintainers@lists.alioth.debian.org
+    - anja.kefala@gmail.com
+  categories:
+    - misc
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: visidata
+  binname: visidata
+  visiblename: visidata
+  version: 3.5.1
+  origversion: 3.5.1-1
+  status: newest
+  summary: Terminal spreadsheet multitool for discovering and arranging data
+  licenses:
+    - GPL-3.0-only
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: visidata
+  binname: visidata
+  visiblename: visidata
+  version: 3.5.1
+  origversion: 3.5.1-1
+  status: newest
+  summary: Terminal spreadsheet multitool for discovering and arranging data
+  licenses:
+    - GPL-3.0-only
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: visidata
+  binname: visidata
+  visiblename: visidata
+  version: 3.5.1
+  origversion: 3.5.1-1
+  status: newest
+  summary: Terminal spreadsheet multitool for discovering and arranging data
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_edge
   subrepo: testing
   srcname: visidata
@@ -55,8 +102,8 @@
   srcname: visidata
   binname: visidata
   visiblename: visidata
-  version: "3.5"
-  origversion: 3.5-1
+  version: 3.5.1
+  origversion: 3.5.1-1
   status: newest
   summary: Terminal spreadsheet multitool for discovering and arranging data
   licenses:
@@ -243,21 +290,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: visidata
-  binnames:
-    - visidata
-    - python3-visidata
-  visiblename: visidata
-  version: "3.3"
-  origversion: 3.3-1.fc42
-  status: outdated
-  summary: Terminal interface for exploring and arranging tabular data
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: visidata
   binnames:
@@ -267,6 +299,21 @@
   version: 3.1.1
   origversion: 3.1.1-2.fc42
   status: legacy
+  summary: Terminal interface for exploring and arranging tabular data
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: visidata
+  binnames:
+    - visidata
+    - python3-visidata
+  visiblename: visidata
+  version: "3.3"
+  origversion: 3.3-1.fc42
+  status: outdated
   summary: Terminal interface for exploring and arranging tabular data
   licenses:
     - GPL-3.0-only
@@ -356,57 +403,10 @@
 - repo: homebrew
   srcname: visidata
   visiblename: visidata
-  version: "3.5"
+  version: 3.5.1
   origversion: null
   status: newest
   summary: Terminal spreadsheet multitool for discovering and arranging data
-- repo: kali_rolling
-  subrepo: main
-  srcname: visidata
-  binnames:
-    - visidata
-  visiblename: visidata
-  version: "3.4"
-  origversion: 3.4-1
-  status: outdated
-  maintainers:
-    - debian-science-maintainers@lists.alioth.debian.org
-    - anja.kefala@gmail.com
-  categories:
-    - misc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: visidata
-  binname: visidata
-  visiblename: visidata
-  version: "3.5"
-  origversion: 3.5-1
-  status: newest
-  summary: Terminal spreadsheet multitool for discovering and arranging data
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: visidata
-  binname: visidata
-  visiblename: visidata
-  version: "3.5"
-  origversion: 3.5-1
-  status: newest
-  summary: Terminal spreadsheet multitool for discovering and arranging data
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: visidata
-  binname: visidata
-  visiblename: visidata
-  version: "3.5"
-  origversion: 3.5-1
-  status: newest
-  summary: Terminal spreadsheet multitool for discovering and arranging data
-  licenses:
-    - GPL-3.0-only
 - repo: nix_stable_24_05
   srcname: visidata
   visiblename: visidata
@@ -472,7 +472,7 @@
   visiblename: visidata
   version: "3.5"
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive terminal multitool for tabular data
   maintainers:
     - 7c6f434c@mail.ru
@@ -484,7 +484,7 @@
   visiblename: visidata
   version: "3.5"
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive terminal multitool for tabular data
   maintainers:
     - 7c6f434c@mail.ru
@@ -495,9 +495,9 @@
   srcname: math/visidata
   binname: visidata
   visiblename: math/visidata
-  version: 3.4pl1
+  version: 3.5.1
   origversion: null
-  status: outdated
+  status: newest
   summary: console-based multitool to explore and arrange tabular data
   maintainers:
     - stu.ports@spacehopper.org
@@ -517,7 +517,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: visidata
   binnames:
     - visidata
@@ -531,7 +531,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: visidata
   binnames:
     - visidata
@@ -549,7 +549,7 @@
   visiblename: visidata
   version: "3.5"
   origversion: 3.5-1
-  status: newest
+  status: outdated
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: visidata
@@ -630,7 +630,7 @@
   srcname: visidata
   binname: visidata
   visiblename: visidata
-  version: "3.5"
+  version: 3.5.1
   origversion: null
   status: newest
   summary: A terminal spreadsheet multitool for discovering and arranging data
@@ -781,7 +781,7 @@
   visiblename: VisiData
   version: "3.5"
   origversion: null
-  status: newest
+  status: outdated
   summary: software for for exploring and manipulating data
   licenses:
     - GNU General Public License, version 3.0
