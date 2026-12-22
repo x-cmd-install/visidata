@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 148891,
       "digest": "sha256:ec1a340ad40399d9279166e5d33980fd86c5b36ab55e345867ffa58bc13ea9ae",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-14T22:30:57Z",
       "updated_at": "2026-12-14T22:30:58Z",
       "browser_download_url": "https://github.com/saulpw/visidata/releases/download/v3.5.1/man.md"
