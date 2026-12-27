@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 2 | 0 | 0 | 1 | 19 |
-| last60d | 2026-10-27 | 2 | 2 | 1 | 4 | 2 | 28 |
-| 90d | 2026-09-27 | 2 | 29 | 3 | 10 | 2 | 156 |
-| last180d | 2026-06-29 | 3 | 53 | 3 | 48 | 2 | 196 |
-| 360d | 2025-12-31 | 3 | 168 | 3 | 125 | 2 | 611 |
-| last720d | 2025-01-05 | 5 | 262 | 3 | 220 | 2 | 1039 |
+| 30d | 2026-11-27 | 1 | 2 | 0 | 0 | 1 | 14 |
+| last60d | 2026-10-28 | 2 | 2 | 1 | 4 | 2 | 24 |
+| 90d | 2026-09-28 | 2 | 29 | 3 | 10 | 2 | 151 |
+| last180d | 2026-06-30 | 3 | 53 | 3 | 46 | 2 | 191 |
+| 360d | 2026-01-01 | 3 | 168 | 3 | 124 | 2 | 603 |
+| last720d | 2025-01-06 | 5 | 261 | 3 | 220 | 2 | 1039 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for visidata lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:48:31Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:46:59Z._
