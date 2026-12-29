@@ -50,9 +50,9 @@
   srcname: visidata
   binname: visidata
   visiblename: visidata
-  version: "3.3"
-  origversion: 3.3-r1
-  status: outdated
+  version: 3.5.1
+  origversion: 3.5.1-r0
+  status: newest
   summary: Terminal spreadsheet multitool
   maintainers:
     - wenhepingalpine@sohu.com
@@ -63,9 +63,9 @@
   srcname: visidata
   binname: visidata-doc
   visiblename: visidata-doc
-  version: "3.3"
-  origversion: 3.3-r1
-  status: outdated
+  version: 3.5.1
+  origversion: 3.5.1-r0
+  status: newest
   summary: Terminal spreadsheet multitool (documentation)
   maintainers:
     - wenhepingalpine@sohu.com
@@ -76,9 +76,9 @@
   srcname: visidata
   binname: visidata-pyc
   visiblename: visidata-pyc
-  version: "3.3"
-  origversion: 3.3-r1
-  status: outdated
+  version: 3.5.1
+  origversion: 3.5.1-r0
+  status: newest
   summary: Precompiled Python bytecode for visidata
   maintainers:
     - wenhepingalpine@sohu.com
@@ -89,9 +89,9 @@
   srcname: visidata
   binname: visidata-zsh-completion
   visiblename: visidata-zsh-completion
-  version: "3.3"
-  origversion: 3.3-r1
-  status: outdated
+  version: 3.5.1
+  origversion: 3.5.1-r0
+  status: newest
   summary: Zsh completions for visidata
   maintainers:
     - wenhepingalpine@sohu.com
@@ -482,9 +482,9 @@
 - repo: nix_unstable
   srcname: visidata
   visiblename: visidata
-  version: "3.5"
+  version: 3.5.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Interactive terminal multitool for tabular data
   maintainers:
     - 7c6f434c@mail.ru
@@ -517,7 +517,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: visidata
   binnames:
     - visidata
@@ -531,7 +531,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: visidata
   binnames:
     - visidata
@@ -547,9 +547,9 @@
 - repo: pld
   srcname: visidata
   visiblename: visidata
-  version: "3.5"
-  origversion: 3.5-1
-  status: outdated
+  version: 3.5.1
+  origversion: 3.5.1-1
+  status: newest
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: visidata
@@ -618,14 +618,6 @@
     - anja.kefala@gmail.com
   categories:
     - misc
-- repo: slackbuilds
-  srcname: office/visidata
-  visiblename: office/visidata
-  version: "2.11"
-  origversion: null
-  status: outdated
-  categories:
-    - office
 - repo: solus
   srcname: visidata
   binname: visidata
@@ -763,6 +755,18 @@
     - anja.kefala@gmail.com
   categories:
     - universe/misc
+- repo: vaur
+  srcname: visidata-git
+  binname: visidata-git
+  visiblename: visidata-git
+  version: 2.10.1.g987fd75f
+  origversion: 2.10.1.g987fd75f-2
+  status: rolling
+  summary: A console spreadsheet tool for discovering and arranging data
+  maintainers:
+    - earl@aur
+  licenses:
+    - GPLv3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: visidata
@@ -776,12 +780,3 @@
     - daniel.eysser@gmail.com
   licenses:
     - GPL-3.0-only
-- repo: wikidata
-  srcname: Q61101023
-  visiblename: VisiData
-  version: "3.5"
-  origversion: null
-  status: outdated
-  summary: software for for exploring and manipulating data
-  licenses:
-    - GNU General Public License, version 3.0
