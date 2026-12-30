@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,553 · **Forks**: 381 · **Open issues**: 1,731 · **Contributors**: 128
+- **Stars**: 9,554 · **Forks**: 381 · **Open issues**: 1,731 · **Contributors**: 128
 
 ## Totals (cumulative)
 
@@ -58,36 +58,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 2 | 1 | 0 | 2 | 0 |
-| last60d | 2026-10-30 | 1 | 2 | 2 | 4 | 3 | 0 |
-| 90d | 2026-09-30 | 2 | 29 | 4 | 10 | 3 | 0 |
-| last180d | 2026-07-02 | 2 | 51 | 4 | 39 | 3 | 0 |
-| 360d | 2026-01-03 | 3 | 168 | 4 | 124 | 3 | 0 |
-| last720d | 2025-01-08 | 5 | 257 | 4 | 219 | 3 | 1039 |
+| 30d | 2026-11-30 | 1 | 2 | 1 | 0 | 2 | 14 |
+| last60d | 2026-10-31 | 1 | 2 | 2 | 4 | 3 | 24 |
+| 90d | 2026-10-01 | 2 | 29 | 4 | 9 | 3 | 151 |
+| last180d | 2026-07-03 | 2 | 50 | 4 | 38 | 3 | 191 |
+| 360d | 2026-01-04 | 3 | 168 | 4 | 124 | 3 | 603 |
+| last720d | 2025-01-09 | 5 | 255 | 4 | 219 | 3 | 1039 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [man.md](https://github.com/saulpw/visidata/releases/download/v3.5.1/man.md) | 145.4 KiB | `other` |
-
-## Distribution status
-
-Reported by **60** distros on [repology.org](https://repology.org/project/visidata). **13** are ✅ on the latest upstream release, **42** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.4` | ⚠️ outdated |
-| Debian 14 | `3.4` | ⚠️ outdated |
-| Debian 13 | `3.0.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.0.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
-| Arch | `3.5.1` | ✅ latest |
-| Homebrew | `3.5.1` | ✅ latest |
-| Fedora rawhide | `3.3` | ⚠️ outdated |
-| Nix unstable | `3.5.1` | ✅ latest |
-| Void | `3.3` | ⚠️ outdated |
-| Alpine edge | `3.5.1` | ✅ latest |
 
 ## Improve this data
 
@@ -98,4 +80,4 @@ Install metadata for visidata lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:14:02Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:39:57Z._

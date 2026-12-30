@@ -48,7 +48,7 @@ x install visidata
 
 ## 流行度
 
-- **Star**: 9,553 · **Fork**: 381 · **开放 issue**: 1,731 · **贡献者**: 128
+- **Star**: 9,554 · **Fork**: 381 · **开放 issue**: 1,731 · **贡献者**: 128
 
 ## 累计统计
 
@@ -58,36 +58,18 @@ x install visidata
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 2 | 1 | 0 | 2 | 0 |
-| last60d | 2026-10-30 | 1 | 2 | 2 | 4 | 3 | 0 |
-| 90d | 2026-09-30 | 2 | 29 | 4 | 10 | 3 | 0 |
-| last180d | 2026-07-02 | 2 | 51 | 4 | 39 | 3 | 0 |
-| 360d | 2026-01-03 | 3 | 168 | 4 | 124 | 3 | 0 |
-| last720d | 2025-01-08 | 5 | 257 | 4 | 219 | 3 | 1039 |
+| 30d | 2026-11-30 | 1 | 2 | 1 | 0 | 2 | 14 |
+| last60d | 2026-10-31 | 1 | 2 | 2 | 4 | 3 | 24 |
+| 90d | 2026-10-01 | 2 | 29 | 4 | 9 | 3 | 151 |
+| last180d | 2026-07-03 | 2 | 50 | 4 | 38 | 3 | 191 |
+| 360d | 2026-01-04 | 3 | 168 | 4 | 124 | 3 | 603 |
+| last720d | 2025-01-09 | 5 | 255 | 4 | 219 | 3 | 1039 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [man.md](https://github.com/saulpw/visidata/releases/download/v3.5.1/man.md) | 145.4 KiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/visidata) 上共有 **60** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**42** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.4` | ⚠️ outdated |
-| Debian 14 | `3.4` | ⚠️ outdated |
-| Debian 13 | `3.0.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.0.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
-| Arch | `3.5.1` | ✅ latest |
-| Homebrew | `3.5.1` | ✅ latest |
-| Fedora rawhide | `3.3` | ⚠️ outdated |
-| Nix unstable | `3.5.1` | ✅ latest |
-| Void | `3.3` | ⚠️ outdated |
-| Alpine edge | `3.5.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -98,4 +80,4 @@ visidata 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:14:03Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:39:58Z._
