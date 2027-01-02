@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,552 · **Forks**: 381 · **Open issues**: 1,731 · **Contributors**: 128
+- **Stars**: 9,554 · **Forks**: 382 · **Open issues**: 1,731 · **Contributors**: 127
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 2 | 1 | 0 | 2 | 14 |
-| last60d | 2026-11-02 | 1 | 2 | 1 | 4 | 3 | 24 |
-| 90d | 2026-10-03 | 2 | 29 | 4 | 6 | 3 | 151 |
-| last180d | 2026-07-05 | 2 | 50 | 4 | 36 | 3 | 191 |
-| 360d | 2026-01-06 | 3 | 168 | 4 | 121 | 3 | 603 |
-| last720d | 2025-01-11 | 5 | 254 | 4 | 218 | 3 | 1039 |
+| 30d | 2026-12-03 | 1 | 0 | 1 | 0 | 2 | 14 |
+| last60d | 2026-11-03 | 1 | 2 | 1 | 4 | 3 | 24 |
+| 90d | 2026-10-04 | 2 | 29 | 4 | 6 | 3 | 151 |
+| last180d | 2026-07-06 | 2 | 50 | 4 | 35 | 3 | 191 |
+| 360d | 2026-01-07 | 3 | 168 | 4 | 121 | 3 | 603 |
+| last720d | 2025-01-12 | 5 | 254 | 4 | 218 | 3 | 1038 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for visidata lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:46:58Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:25:45Z._
